@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="username-section">
+            <h2>Welcome to Modern Calculator</h2>
+            <div class="cool-name-input">
+                <div class="animated-text">
+                    <span class="typing-effect">Please tell us your name...</span>
+                </div>
+                <div class="name-input-box">
+                    <input type="text" id="cool-username" placeholder="" autocomplete="off">
+                    <div class="input-line"></div>
+                    <div class="floating-label">Enter Your Name</div>
+                </div>
+                <div class="particles"></div>
+            </div>
+            <button id="start-btn">
+                <span>Launch Calculator</span>
+                <div class="btn-particles"></div>
+            </button>
+        </div>
+        <div id="calculator-section" style="display:none;">
+            <div class="display">
+                <span id="calc-display"></span>
+            </div>
+            <div class="buttons">
+                <button class="btn" data-value="1">1</button>
+                <button class="btn" data-value="2">2</button>
+                <button class="btn" data-value="3">3</button>
+                <button class="btn" data-value="+">+</button>
+                <button class="btn" data-value="4">4</button>
+                <button class="btn" data-value="5">5</button>
+                <button class="btn" data-value="6">6</button>
+                <button class="btn" data-value="-">-</button>
+                <button class="btn" data-value="7">7</button>
+                <button class="btn" data-value="8">8</button>
+                <button class="btn" data-value="9">9</button>
+                <button class="btn" data-value="*">×</button>
+                <button class="btn" data-value="0">0</button>
+                <button class="btn" data-value="C">C</button>
+                <button class="btn" data-value="=">=</button>
+                <button class="btn" data-value="/">÷</button>
+            </div>
+            <div id="processing" style="display:none;"></div>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-box">
+            Made by Dishant
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
